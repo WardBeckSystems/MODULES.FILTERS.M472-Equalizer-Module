@@ -107,7 +107,7 @@
      "signal": "EQ(UNBALANCED) IN",
      "how": "rto-144",
      "conf": "high",
-     "file": "Engineering/RTO-144/M472/M472.rto144.json",
+     "file": "WBSps.ca/Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M472-Equalizer-Module/PINOUTS/M472.rto144.json",
      "page": 1
     },
     {
@@ -168,7 +168,7 @@
      "signal": "EQ(UNBALANCED) OUT",
      "how": "rto-144",
      "conf": "high",
-     "file": "Engineering/RTO-144/M472/M472.rto144.json",
+     "file": "WBSps.ca/Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M472-Equalizer-Module/PINOUTS/M472.rto144.json",
      "page": 1
     },
     {

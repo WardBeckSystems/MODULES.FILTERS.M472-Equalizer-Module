@@ -17,6 +17,8 @@ Ward-Beck Systems M472, 1977|10. Wiki page: [M472 on WBSps.ca](https://wardbecks
 
 **On the WBSps forum (2006|39 - 2014|47):** [33 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [1977 - M472 - Equalizer (2).pdf](MANUALS/1977%20-%20M472%20-%20Equalizer%20(2).pdf) page 2 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).

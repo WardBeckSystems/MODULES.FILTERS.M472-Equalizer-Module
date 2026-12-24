@@ -1,6 +1,6 @@
 # M472 - Equalizer Module - 104189294
 
-**LIVE** · $327.79 · 2026|59-11-15 · Grenoble, France
+**LIVE** · $134.01 · 2026|59-11-15 · Grenoble, France
 
 _Ward Beck Systems WBS M472 3-Band Equalizer Module - Vintage Canadian Console EQ_
 
@@ -8,6 +8,20 @@ _Ward Beck Systems WBS M472 3-Band Equalizer Module - Vintage Canadian Console E
 - Seen on: Reverb
 - Condition: Non Functioning
 - Link: https://reverb.com/item/104189294-ward-beck-systems-wbs-m472-3-band-equalizer-module-vintage-canadian-console-eq
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 327.79 USD | LIVE |
+| 2026|59-12-15 | 326.34 USD | LIVE |
+| 2026|59-12-16 | 325.64 USD | LIVE |
+| 2026|59-12-17 | 325.46 USD | LIVE |
+| 2026|59-12-18 | 324.22 USD | LIVE |
+| 2026|59-12-19 | 324.68 USD | LIVE |
+| 2026|59-12-21 | 134.35 USD | LIVE |
+| 2026|59-12-22 | 134.00 USD | LIVE |
+| 2026|59-12-23 | 134.01 USD | LIVE |
 
 ## Description
 

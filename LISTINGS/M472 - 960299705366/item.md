@@ -18,6 +18,13 @@ _Ward Beck M472 Equalizer Module Console Strips Package Lot X4 AS IS UNTESTED_
 | 2026|59-12-14 | 28.00 USD | LIVE |
 | 2026|59-12-14 | 299.99 USD | LIVE |
 | 2026|59-12-14 | 431.45 CAD | LIVE |
+| 2026|59-12-15 | 432.77 CAD | LIVE |
+| 2026|59-12-16 | 432.71 CAD | LIVE |
+| 2026|59-12-17 | 434.48 CAD | LIVE |
+| 2026|59-12-18 | 433.22 CAD | LIVE |
+| 2026|59-12-19 | 432.92 CAD | LIVE |
+| 2026|59-12-22 | 431.18 CAD | LIVE |
+| 2026|59-12-23 | 430.43 CAD | LIVE |
 
 ## Description
 

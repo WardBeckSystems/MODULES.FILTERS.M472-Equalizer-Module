@@ -1,6 +1,6 @@
 # M472 - Equalizer Module - 90117704
 
-**SOLD** · $475 · 2025|58-05-19 · Glendale, CA, United States
+**SOLD** · $475 · 2025|58-05-18 · Glendale, CA, United States
 
 _2 Ward Beck WBS M472 3-Band Equalizer Modules in Powered Chassis #56495_
 

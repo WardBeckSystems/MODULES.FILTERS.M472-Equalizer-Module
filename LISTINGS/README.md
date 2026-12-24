@@ -4,7 +4,7 @@
 
 ## M460+M460M+M462+M464+M466+M466M+M470C+M472+M473+M479 - Input Module - 1701073734921783
 
-**LIVE** · CA$1,176 · 2026|59-12-14 · Kitchener, ON · [details](<M460 - 1701073734921783/item.md>)
+**ENDED** · CA$1,176 · 2026|59-12-14 · Kitchener, ON · [details](<M460 - 1701073734921783/item.md>)
 
 <a href="M460%20-%201701073734921783/1701073734921783%20-%2001.jpg"><img src="M460%20-%201701073734921783/1701073734921783%20-%2001.jpg" width="200" alt="M460+M460M+M462+M464+M466+M466M+M470C+M472+M473+M479 - Input Module - 1701073734921783 - 01.jpg"></a>
 <a href="M460%20-%201701073734921783/1701073734921783%20-%2002.jpg"><img src="M460%20-%201701073734921783/1701073734921783%20-%2002.jpg" width="200" alt="M460+M460M+M462+M464+M466+M466M+M470C+M472+M473+M479 - Input Module - 1701073734921783 - 02.jpg"></a>
@@ -28,7 +28,7 @@ _and 20 more in [M472 - Equalizer Module - 960299705366](<M472 - 960299705366/>)
 
 ## M472 - Equalizer Module - 104189294
 
-**LIVE** · $327.79 · 2026|59-11-15 · Grenoble, France · [details](<M472 - 104189294/item.md>)
+**LIVE** · $134.01 · 2026|59-11-15 · Grenoble, France · [details](<M472 - 104189294/item.md>)
 
 <a href="M472%20-%20104189294/104189294%20-%2001.jpg"><img src="M472%20-%20104189294/104189294%20-%2001.jpg" width="200" alt="M472 - Equalizer Module - 104189294 - 01.jpg"></a>
 <a href="M472%20-%20104189294/104189294%20-%2002.jpg"><img src="M472%20-%20104189294/104189294%20-%2002.jpg" width="200" alt="M472 - Equalizer Module - 104189294 - 02.jpg"></a>
@@ -64,7 +64,7 @@ _and 20 more in [M472 - Equalizer Module - 960299705366](<M472 - 960299705366/>)
 
 ## M472 - Equalizer Module - 90117704
 
-**SOLD** · $475 · 2025|58-05-19 · Glendale, CA, United States · [details](<M472 - 90117704/item.md>)
+**SOLD** · $475 · 2025|58-05-18 · Glendale, CA, United States · [details](<M472 - 90117704/item.md>)
 
 <a href="M472%20-%2090117704/90117704%20-%2001.jpg"><img src="M472%20-%2090117704/90117704%20-%2001.jpg" width="200" alt="M472 - Equalizer Module - 90117704 - 01.jpg"></a>
 <a href="M472%20-%2090117704/90117704%20-%2002.jpg"><img src="M472%20-%2090117704/90117704%20-%2002.jpg" width="200" alt="M472 - Equalizer Module - 90117704 - 02.jpg"></a>
@@ -83,7 +83,7 @@ _and 11 more in [M472 - Equalizer Module - 90117704](<M472 - 90117704/>)_
 
 ## M472 - Equalizer Module - 63580124
 
-**SOLD** · $872.41 · 2022|55-11-26 · Salmon Arm, Canada · [details](<M472 - 63580124/item.md>)
+**SOLD** · $872.23 · 2022|55-11-26 · Salmon Arm, Canada · [details](<M472 - 63580124/item.md>)
 
 <a href="M472%20-%2063580124/63580124%20-%2001.jpg"><img src="M472%20-%2063580124/63580124%20-%2001.jpg" width="200" alt="M472 - Equalizer Module - 63580124 - 01.jpg"></a>
 <a href="M472%20-%2063580124/63580124%20-%2002.jpg"><img src="M472%20-%2063580124/63580124%20-%2002.jpg" width="200" alt="M472 - Equalizer Module - 63580124 - 02.jpg"></a>
